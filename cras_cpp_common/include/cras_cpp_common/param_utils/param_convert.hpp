@@ -11,6 +11,7 @@
 
 #include <array>
 #include <cfloat>
+#include <climits>
 #include <limits>
 #include <list>
 #include <set>
